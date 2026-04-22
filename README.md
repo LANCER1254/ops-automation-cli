@@ -48,3 +48,4 @@ commands/
 ---
 
 Author: Lancer
+> Public review requested for CLI safety, maintainability, and automation design.
